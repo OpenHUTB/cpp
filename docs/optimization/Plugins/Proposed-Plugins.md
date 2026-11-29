@@ -28,7 +28,7 @@
 
 一个世界子系统，外加实例化 Actor 工作流程，用于管理大量基于 PhysX 的实例化刚体。无需生成数千个独立的 `AActor`/`UPrimitiveComponent` 对象，只需保留一个或几个实例化网格 Actor 用于渲染，子系统即可创建和更新每个实例的 PhysX 刚体，并将其姿态写回 ISM/HISM 实例变换。
 
-已在 1.11 版本集成。参见[实例​​化物理](../Physics/Instanced-Physics.md)。
+已在 1.11 版本集成。参见[实例化物理](../Physics/Instanced-Physics.md)。
 
 
 [仓库](https://github.com/Dragomirson/PhysXInstancedSubsystem) ·
