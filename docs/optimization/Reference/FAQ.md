@@ -76,7 +76,7 @@ Vite 目前基于 Visual Studio 2026、MSVC 14.50 和 Windows SDK 10.0.26100 开
 
 ### 我应该使用哪种全局光照？
 
-对于大多数项目，建议使用 DDGI 和 SSGI。DDGI 提供低频间接反射，而 SSGI 则添加了其探测网格无法解析的接触尺度细节。如果物体静止不动，静态 DDGI 更经济高效且效果​​更佳。逐像素光线追踪全局光照仅供参考，默认情况下会被编译排除。请参见[全局光照](../Rendering/Global-Illumination.md)部分。
+对于大多数项目，建议使用 DDGI 和 SSGI。DDGI 提供低频间接反射，而 SSGI 则添加了其探测网格无法解析的接触尺度细节。如果物体静止不动，静态 DDGI 更经济高效且效果更佳。逐像素光线追踪全局光照仅供参考，默认情况下会被编译排除。请参见[全局光照](../Rendering/Global-Illumination.md)部分。
 
 
 ### 为什么选择 SMAA 而不是 TAA？
