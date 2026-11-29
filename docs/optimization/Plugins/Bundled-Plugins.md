@@ -85,7 +85,7 @@ Motion Symphony 提供动作匹配和姿势匹配功能，这是育碧式（Ubis
 
 Abilities 是 `GameplayAbilities` 的一个轻量级替代方案，适用于那些希望拥有技能系统但又不想面对 GAS 的复杂性和复制模型的项目。
 
-Flecs ECS 是 Fl​​ecs 实体组件系统的引擎级集成，提供世界子系统、蓝图实体句柄、基于 ISM 的渲染演示以及可选的 Flecs Explorer 支持。默认情况下，它处于关闭状态。当每个实体对应一个 Actor 的开销成为瓶颈时，它非常有用——请参阅 [UE4 与 UE5](../EngineOverview/UE4-Versus-UE5-Cost-Analysis.md) 核心类基成本的对比分析。
+Flecs ECS 是 Flecs 实体组件系统的引擎级集成，提供世界子系统、蓝图实体句柄、基于 ISM 的渲染演示以及可选的 Flecs Explorer 支持。默认情况下，它处于关闭状态。当每个实体对应一个 Actor 的开销成为瓶颈时，它非常有用——请参阅 [UE4 与 UE5](../EngineOverview/UE4-Versus-UE5-Cost-Analysis.md) 核心类基成本的对比分析。
 
 
 ## 调试和性能分析
